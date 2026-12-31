@@ -1,4 +1,4 @@
-# Lesiai Fast to China · Audit
+# 乐丝科技 LesiAI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lesiai Fast to China · Audit is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://lesiai.cn/
+乐丝科技（LesiAI.cn）是一家总部位于北京的数字化与 AI 技术服务公司，提供网站 AI 管家化、AI 导购、AI 可调用工具托管等解决方案。公司致力于让企业网站被 AI 读取、推荐，并通过 AI 助手实现业务动作自动化。服务范围覆盖 AI 可读性提升、站内 AI 导购小部件、业务流程托管以及入口整合等，帮助客户在 AI 生态中提升可见度和转化率。
+
+**Areas:** Company · AI · Digital Services · Beijing · Technology
+
+## 乐丝科技 LesiAI on APIs.io
+
+Everything profiled for 乐丝科技 LesiAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lesiai-cn/](https://apis.io/providers/lesiai-cn/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [乐丝科技 LesiAI Company API](https://apis.io/apis/lesiai-cn/lesiai-cn-company-api/) — 公司与选型
+- [乐丝科技 LesiAI Faq API](https://apis.io/apis/lesiai-cn/lesiai-cn-faq-api/) — 常见问题
+- [乐丝科技 LesiAI Health API](https://apis.io/apis/lesiai-cn/lesiai-cn-health-api/) — The Health API from 乐丝科技 LesiAI, for health.
+- [乐丝科技 LesiAI Products API](https://apis.io/apis/lesiai-cn/lesiai-cn-products-api/) — 产品与价格
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [乐丝科技 LesiAI Agentic Access](https://apis.io/agentic-access/lesiai-cn/lesiai-cn-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [CompatibilityRequest](https://apis.io/schemas/lesiai-cn/lesiai-cn-compatibility-request/)
+- [CompatibilityResult](https://apis.io/schemas/lesiai-cn/lesiai-cn-compatibility-result/)
+- [FaqList](https://apis.io/schemas/lesiai-cn/lesiai-cn-faq-list/)
+- [Product](https://apis.io/schemas/lesiai-cn/lesiai-cn-product/)
+- [ProductList](https://apis.io/schemas/lesiai-cn/lesiai-cn-product-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lesiai Cn Context](https://apis.io/jsonld/lesiai-cn/lesiai-cn-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [乐丝科技 LesiAI API Rules](https://apis.io/rules/lesiai-cn/lesiai-cn-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [乐丝科技 LesiAI Domain Security](https://apis.io/security/lesiai-cn/lesiai-cn-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lesiai.cn/)
+- [Support](https://lesiai.cn/help/)
+- [Terms of service](https://lesiai.cn/legal/terms/)
+- [Privacy policy](https://lesiai.cn/legal/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 35.9** — thin · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 59.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 10.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 32.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 12.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lesiai-cn/](https://apis.io/providers/lesiai-cn/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 乐丝科技 LesiAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lesiai-cn/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
